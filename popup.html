@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+    body {
+      width: 280px;
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #f0f2f5;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .container {
+      width: 100%;
+      padding: 25px 20px;
+      background: white;
+      text-align: center;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05); 
+    }
+
+    h2 {
+      font-size: 18px;
+      margin: 0 0 5px 0;
+      color: #1a1a1a;
+      font-weight: 700;
+    }
+
+    .live-rate {
+      font-size: 11px;
+      color: #27ae60;
+      font-weight: 600;
+      margin-bottom: 20px;
+      background: #eafaf1;
+      padding: 4px 10px;
+      border-radius: 12px;
+      display: inline-block;
+    }
+
+    .input-group {
+      margin-bottom: 15px;
+      text-align: left;
+    }
+
+    label {
+      font-size: 12px;
+      color: #666;
+      font-weight: 500;
+      margin-bottom: 5px;
+      display: block;
+    }
+
+    input {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 12px;
+      font-size: 16px;
+      font-family: 'Poppins', sans-serif;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      outline: none;
+      transition: border-color 0.3s;
+    }
+
+    input:focus {
+      border-color: #3498db;
+    }
+
+    .result-box {
+      background: #34495e;
+      color: white;
+      padding: 15px;
+      border-radius: 8px;
+      margin-top: 15px;
+    }
+
+    .result-label {
+      font-size: 11px;
+      opacity: 0.8;
+      margin-bottom: 5px;
+    }
+
+    .result-value {
+      font-size: 22px;
+      font-weight: 700;
+      word-wrap: break-word;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>💸 Quick Converter</h2>
+    <div id="rateDisplay" class="live-rate">Loading live rates...</div>
+    
+    <div class="input-group">
+      <label>Enter Amount (USD)</label>
+      <input type="number" id="usdInput" placeholder="e.g. 15.99">
+    </div>
+
+    <div class="result-box">
+      <div class="result-label">Sri Lankan Rupees (LKR)</div>
+      <div id="lkrOutput" class="result-value">Rs. 0.00</div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

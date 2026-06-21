@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Live Currency Converter",
+  "version": "1.0",
+  "description": "Live USD to LKR converter using real-time exchange rates.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Convert Currency"
+  },
+  "permissions": []
+}
